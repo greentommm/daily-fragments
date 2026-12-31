@@ -1,0 +1,35 @@
+{
+  "name": "daily-fragments",
+  "version": "1.0.0",
+  "description": "Generative Typography Journal — transform everyday thoughts into experimental typographic artworks.",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/greentommm/daily-fragments.git"
+  },
+  "dependencies": {
+    "idb": "^8.0.4",
+    "lucide-react": "^1.97.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^9.39.5",
+    "eslint-config-next": "^16.5.3",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3"
+  }
+}
